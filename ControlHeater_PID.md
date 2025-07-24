@@ -48,7 +48,7 @@ if (now - heatStart > heatTimeout && abs(printer.currentTemp - printer.setTemp) 
 
 ## ⚙️ PWM 輸出策略
 
-### 3. rampRate 參與 maxOut 限制（已實作）
+### 3. rampRate 參與 maxOut 限制
 
 ```cpp
 if (deltaT > 20.0f) {
@@ -99,10 +99,10 @@ float Kr;  // 預設建議 0.2～0.5
 
 | 參數 | 初始值 | 備註 |
 |------|--------|------|
-| `Kp` | 20.0   | 比例增益 |
-| `Ki` | 1.0    | 積分增益 |
-| `Kd` | 50.0   | 微分增益 |
-| `Kr` | 0.3    | rampRate 權重（如啟用）|
+| `Kp` | 0.6   | 比例增益 |
+| `Ki` | 0.05    | 積分增益 |
+| `Kd` | 1.2   | 微分增益 |
+| `Kr` | 0.5    | rampRate 權重|
 
 ---
 
@@ -116,5 +116,3 @@ float Kr;  // 預設建議 0.2～0.5
 - `Kr`：rampRate 在 PID 公式中的權重
 
 ---
-
-_此筆記由 ChatGPT 協助整理，如需自訂格式可進一步微調。_
