@@ -7,7 +7,7 @@
 ## 📚 目錄
 
 ### 🧪 測試與開發筆記
-- [Motor_Parameters]
+- [[Motor_Parameters]]
 - [[PID_Tuning_Log|溫度 PID 控制與 Log 記錄]]
 - [[A4988_Setup|A4988 微步設定與接線說明]]
 - [[Power_Supply|電源供應注意事項]]
