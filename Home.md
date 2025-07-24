@@ -8,20 +8,20 @@
 
 ### 🧪 測試與開發筆記
 - [[Motor_Parameters]]
-- [[PID_Tuning_Log|溫度 PID 控制與 Log 記錄]]
-- [[A4988_Setup|A4988 微步設定與接線說明]]
-- [[Power_Supply|電源供應注意事項]]
+- [[PID_Tuning_Log]]
+- [[A4988_Setup]]
+- [[Power_Supply]]
 
 ### 🔧 控制與硬體配置
-- [[Pin_Definitions|Arduino 腳位與 CNC Shield 接法]]
-- [[Extruder_Setup|E 軸接線與控制注意]]
-- [[Microstepping_Effect|微步對力矩的影響]]
+- [[Pin_Definitions]]
+- [[Extruder_Setup]]
+- [[Microstepping_Effect]]
 
 ### 📖 使用與除錯
-- [[G-code_Behavior|G-code 行為與指令效果]]
-- [[LCD_UI|LCD 顯示邏輯與動畫]]
-- [[Button_Control|單鍵操作邏輯說明]]
+- [[G-code_Behavior]]
+- [[LCD_UI]]
+- [[Button_Control]]
 
 ### 📎 附錄與連結
-- [[External_Resources|參考網站與資料]]
-- [[Debug_Mode|DEBUG_INPUT 模式介紹]]
+- [[External_Resources]]
+- [[Debug_Mode]]
