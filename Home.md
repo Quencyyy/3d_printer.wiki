@@ -11,6 +11,7 @@
 - [[PID_Tuning_Log]]
 - [[A4988_Setup]]
 - [[Power_Supply]]
+- [[controlHeater_PID_notes]]
 
 ### 🔧 控制與硬體配置
 - [[Pin_Definitions]]
