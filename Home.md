@@ -26,3 +26,17 @@
 ### 📎 附錄與連結
 - [[External_Resources]]
 - [[Debug_Mode]]
+
+---
+
+## 編譯需求
+
+- Arduino IDE
+- 支援板子：UNO / Nano / Mega 等，目前專案使用UNO，program storage space 占97%，使用NANO可能會不足空間
+- 使用以下函式庫：
+  - `LiquidCrystal_I2C`
+  - `Bounce2`
+  - `EEPROM`
+  - `EnableInterrupt`
+
+---
